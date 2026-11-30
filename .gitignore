@@ -1,0 +1,15 @@
+# This ignore file keeps generated and machine specific frontend outputs out of
+# version control. Node dependencies are restored using the committed lockfile,
+# and Next.js builds its own server and browser bundles locally. Next also writes
+# environment declarations, while TypeScript may save an incremental build cache.
+# Playwright produces run artifacts that are useful for diagnosing local failures
+# but should not be committed. No application functions are implemented here;
+# the patterns only tell Git which paths are disposable. Source files, test
+# scenarios, configuration, the dependency lockfile, and repository documentation
+# remain tracked so another reviewer can reproduce the build from the same inputs.
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+playwright-report/
+test-results/
