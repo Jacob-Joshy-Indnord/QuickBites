@@ -1,0 +1,27 @@
+{
+  "//": "This manifest describes the standalone QuickBite frontend preview and declares the tools used to develop, build, and verify it. The dev script starts Next.js locally, build pre-renders the production route, and start serves that build. The test script runs the browser acceptance scenarios in Chromium through Playwright. Next and React own rendering, while Tailwind and PostCSS generate the styling used by the page. TypeScript and the associated type packages check the application and test sources. This file defines scripts and dependencies rather than application functions. It intentionally has no backend, authentication, catalogue, ordering, or external asset dependencies, keeping the preview independent of production services.",
+  "name": "quickbite-frontend-preview",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "npm run build && playwright test",
+    "test:browser": "playwright test"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.2.9",
+    "react-dom": "19.2.9"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "postcss": "^8.5.0",
+    "tailwindcss": "3.4.19",
+    "typescript": "^5.9.0"
+  }
+}

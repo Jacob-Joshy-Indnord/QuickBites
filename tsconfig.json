@@ -1,0 +1,30 @@
+// This file configures TypeScript for QuickBite's Next.js preview and its tests.
+// Strict checking keeps component props and browser assertions well typed.
+// Next.js performs the actual JavaScript compilation, so this configuration
+// asks TypeScript to check sources without emitting a separate output tree.
+// The Next.js plugin provides framework-aware diagnostics, and the included
+// generated types ensure routes can be checked after a production build.
+// Dependencies are excluded from the project source scan. This file defines
+// compiler settings, not application functions. It uses the standard options
+// expected by the App Router, preserving JSX for Next.js and using bundler
+// module resolution to match production compilation.
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "preserve",
+    "incremental": true,
+    "plugins": [{ "name": "next" }]
+  },
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,14 @@
+/*
+ * This stylesheet is the single entry point for the preview's global styling.
+ * Tailwind expands the base layer to supply consistent browser defaults, the
+ * components layer for any component styles declared at build time, and the
+ * utilities layer for the classes used directly in the route and root layout.
+ * There are no application functions, imports from remote font providers, or
+ * additional style resets in this file. Keeping global styling minimal makes
+ * the document easier to inspect in browser tools and keeps the preview
+ * independent of third-party assets. The route can adjust its own typography,
+ * spacing, and interaction styles without introducing side effects elsewhere.
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
