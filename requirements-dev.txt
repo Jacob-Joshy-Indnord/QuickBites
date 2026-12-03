@@ -1,0 +1,13 @@
+# File description: Development and test dependencies for the RoomBook (RB-001)
+# backend API, installed with "pip install -r requirements-dev.txt". It first
+# includes every runtime dependency from requirements.txt, so one command
+# prepares a full local environment. It then adds pytest, which runs the
+# automated test suite in the tests directory, and httpx, which FastAPI's
+# TestClient uses to send in-process HTTP requests to the application without
+# starting a server. This file contains no functions or code; it only lists
+# packages with minimum versions. Keep test-only tools here rather than in
+# requirements.txt, so the production container image stays small and
+# contains only what the running service actually needs.
+-r requirements.txt
+pytest>=8.0
+httpx>=0.27

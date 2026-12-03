@@ -1,0 +1,14 @@
+# File description: Runtime Python dependencies for the RoomBook (RB-001)
+# backend API, installed with "pip install -r requirements.txt". The service
+# runs on Python 3.11 or newer. FastAPI provides the HTTP framework, request
+# validation and the generated OpenAPI document. SQLAlchemy 2.x is the ORM and
+# database layer; PostgreSQL 16 is used in staging and production and SQLite in
+# local development and tests. Pydantic v2 defines request and response
+# schemas. Uvicorn is the ASGI server that runs app.main:app. This file
+# contains no functions; it only lists packages with minimum versions. The
+# PostgreSQL driver and Alembic are added by the data-model and deployment
+# tasks that own migrations and production connectivity.
+fastapi>=0.110
+sqlalchemy>=2.0
+pydantic>=2.5
+uvicorn>=0.27

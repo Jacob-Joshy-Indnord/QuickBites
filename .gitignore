@@ -1,0 +1,17 @@
+# File description: Git ignore rules for the RoomBook (RB-001) repository.
+# These patterns keep generated and machine-local files out of version
+# control. Python bytecode caches (__pycache__ folders and .pyc files) and the
+# pytest cache are rebuilt automatically on every run. Virtual environments
+# (.venv, venv) are created per developer and must never be shared. The local
+# SQLite database (roombook.db) holds development data only and is recreated
+# as needed. Environment files (.env) are ignored because secrets and
+# connection strings belong in Azure Key Vault, never in source control. This
+# file contains no functions; each line is one pattern that Git skips when
+# staging changes.
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+roombook.db
+.env
